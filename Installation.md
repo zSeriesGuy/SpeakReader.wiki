@@ -12,8 +12,8 @@ Install the latest version of [Python 3](https://www.python.org/downloads/window
 * CD to the directory where you unzipped SpeakReader.
 * Type: `python -m venv .\`
 * Type: `.\scripts\activate`
-* Type: `python -m pip install --upgrade pip setuptools`
-* Type: `python -m pip install wheel pip-tools`
+* Type: `pip3 install --upgrade pip setuptools`
+* Type: `pip3 install wheel pip-tools`
 * Install the appropriate PyAudio wheel package for your release of Windows and Python. Several are provided in the PyAudioWheels folder. For example, to install the 32-bit version for Python V3.7: 
     * Type: `pip3 install .\PyAudioWheels\PyAudio-0.2.11-cp37-cp37m-win32.whl`
 * Type: `pip3 install -r requirements.txt`
@@ -49,7 +49,7 @@ SpeakReader will be installed to `/opt/SpeakReader`.
 * Type: `cd SpeakReader`
 * Type: `python3 -m venv /opt/SpeakReader`
 * Type: `source /opt/SpeakReader/bin/activate`
-* Type: `python -m pip install --upgrade pip setuptools wheel pip-tools`
+* Type: `pip3 install --upgrade pip setuptools wheel pip-tools`
 * Type: `pip3 install -r /opt/SpeakReader/requirements.txt`
 * Type: `sudo usermod -aG audio {userid}` where {userid} is the user that you signed in to the terminal with.   
 * Type: `/opt/SpeakReader/bin/python3 /opt/SpeakReader/start.py` to start SpeakReader
