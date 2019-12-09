@@ -10,7 +10,7 @@ Install the latest version of [Python 3](https://www.python.org/downloads/window
 * Extract the ZIP file.
 * Open a CMD window.
 * CD to the directory where you unzipped SpeakReader.
-* Type: `python -m venv .\venv`
+* Type: `python3 -m venv .\venv`
 * Type: `.\venv\scripts\activate`
 * Type: `pip3 install --upgrade pip setuptools wheel pip-tools`
 * Install the appropriate PyAudio wheel package for your release of Windows and Python. Several are provided in the PyAudioWheels folder. For example, to install the 32-bit version for Python V3.7: 
