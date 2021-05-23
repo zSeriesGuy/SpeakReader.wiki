@@ -45,7 +45,9 @@ SpeakReader will be installed to `/opt/SpeakReader`.
         * `sudo apt-get install build-essential libffi-dev libssl-dev libxml2-dev libxslt1-dev libjpeg8-dev zlib1g-dev alsa-utils libatlas-base-dev portaudio19-dev`
         * `sudo apt-get install python3 python3-venv python3-dev`
 * Type: `cd /opt`
-* Type: `sudo git clone https://github.com/zSeriesGuy/SpeakReader.git`
+* Type: `sudo mkdir SpeakReader`
+* Type: `sudo chown userid SpeakReader` where userid is the userid you are signed in with.
+* Type: `git clone https://github.com/zSeriesGuy/SpeakReader.git`
 * Type: `cd SpeakReader`
 * Type: `python3 -m venv /opt/SpeakReader/venv`
 * Type: `source /opt/SpeakReader/venv/bin/activate`
