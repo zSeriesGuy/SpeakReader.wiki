@@ -46,7 +46,7 @@ SpeakReader will be installed to `/opt/SpeakReader`.
         * `sudo apt-get install python3 python3-venv python3-dev`
 * Type: `cd /opt`
 * Type: `sudo mkdir SpeakReader`
-* Type: `sudo chown userid SpeakReader` where userid is the userid you are signed in with.
+* Type: `sudo chown {userid} SpeakReader` where {userid} is the user you are signed in to the terminal with.
 * Type: `git clone https://github.com/zSeriesGuy/SpeakReader.git`
 * Type: `cd SpeakReader`
 * Type: `python3 -m venv /opt/SpeakReader/venv`
