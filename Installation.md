@@ -69,7 +69,7 @@ SpeakReader will be installed to `/opt/SpeakReader`.
     
     If you configure SpeakReader to listen on port 80 or 443 (or any port below 1024), you will need to run SpeakReader as **root** user.
     
-    * Edit `/lib/systemd/system/speakreader/service` and change user and group to *root*.
+    * Edit `/lib/systemd/system/speakreader.service` and change user and group to *root*.
     * `sudo systemctl daemon-reload`
     * `sudo systemctl restart speakreader`
 
